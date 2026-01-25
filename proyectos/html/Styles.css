@@ -1,0 +1,42 @@
+/* 1. Fuente para toda la página */
+body {
+    font-family: "Times New Roman", Times, serif; /* Fuente con remates igual a la foto */
+    line-height: 1.5;
+    color: #1a1a1a;
+    max-width: 900px; /* Para que no se estire demasiado en pantallas grandes */
+    margin: 0 auto;   /* Centra todo el contenido en la pantalla */
+    padding: 20px;
+}
+
+/* 2. Estilo del encabezado */
+encabezado-central {
+    text-align: center;
+}
+
+h1 {
+  font-size: 80px; /* Tamaño grande para el título principal */
+    margin-bottom: 10px;
+}
+
+subtitulo {
+   font-size: 80px; /* Tamaño grande para el título principal */
+    margin-bottom: 10px;
+}
+
+/* 3. La magia de las columnas */
+seccion-columnas {
+    display: flex;       /* Pone las cajas una al lado de la otra */
+    gap: 40px;          /* Espacio entre las columnas */
+    margin-top: 20px;
+}
+
+columna {
+    flex: 1;            /* Ambas columnas ocupan el mismo ancho */
+    text-align: justify; /* Alineación perfecta a los lados */
+}
+
+h3 {
+    font-style: italic;  /* Títulos inclinados como en la imagen */
+    font-weight: normal;
+    font-size: 28px;
+}
