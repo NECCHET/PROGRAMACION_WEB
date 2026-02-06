@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lobster+Two:ital,wght@0,400;0,700;1,400;1,700&display=swap" rel="stylesheet">
+    <style>
+        * {box-sizing: border-box;}
+
+        
+        body{
+
+            
+            margin: 0;
+           font-family: "Lobster Two", sans-serif;
+            background: #19515385;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+        }
+        .card{
+            background: #f8f8f8;
+            width: 320px;
+            border-radius: 16px;
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.12)
+        }
+        .avatar {
+            width: 110px;
+            height: 110px;
+            border-radius: 50%;
+            margin-bottom: 0.75rem;
+        }
+        h1{
+           font-size: 1.4rem;
+           margin: 0.2rem 0; 
+        }
+        .role {
+            color: #19515385;
+            font-size: 0.9rem;
+            margin-bottom: 0.75rem;
+        }
+        .bio{
+            font-size: 0.9rem;
+            color: black;
+            margin-bottom: 1rem;
+        }
+        .Actions{
+            display: flex;
+            gap: 0.5rem;
+            justify-content: center;
+        }
+        .btn{
+            flex: 1;
+            padding: 0.5rem 0.75rem;
+            border-radius: 999px;
+            border: none;
+            font-size: 0.9rem;
+            cursor: pointer;
+            transition: transform 0.05s, box-shadow 0.1s ease,
+            backgraound 0.15s ease;
+        }
+        .btn-primary{
+            background: #060f0d;
+            color: #060f0d;
+            box-shadow: #00bb8c;
+        }
+        .btn-secondary{
+            background: #060f0d;
+            color: #66757585;
+        }
+        .btn:hover{
+            transform: translateY(-1px);
+            box-shadow: #19515385;
+        }
+        .btn:active{
+            transform: translateY(0);
+            box-shadow: none;
+        }
+        .card a{
+            color: inherit;
+            text-decoration: none;
+        }
+
+    </style>
+</head>
+<body>
+    <section class="card">
+        <img class="avatar" src="https://via.placeholder.com/150" alt="Foto de perfil">
+        <h1>Ian michelle padron gutierrez</h1>
+        <P class="role">Desarrollo web jr.</P>
+        <p class="bio">
+            Apasionado por el desarrollo web, el diseño de interfaces y aprendizaje
+            continuo de nuevas tecnologias
+        </p>
+
+        <div class="Actions">
+            <button class="btn btn_primary">
+                <a href="#" target="_blank" rel="nooper_noreferrer">
+                    portafolio
+                </a>
+            </button>
+            <button class="btn btn_seconday">
+                <a href="malito:correo@ejemplo.com">contacto
+                </a>
+
+            </button>
+
+        </div>
+    </section>
+</body>
+</html>

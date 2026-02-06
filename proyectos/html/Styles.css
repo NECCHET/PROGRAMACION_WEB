@@ -1,42 +1,177 @@
-/* 1. Fuente para toda la página */
-body {
-    font-family: "Times New Roman", Times, serif; /* Fuente con remates igual a la foto */
-    line-height: 1.5;
-    color: #1a1a1a;
-    max-width: 900px; /* Para que no se estire demasiado en pantallas grandes */
-    margin: 0 auto;   /* Centra todo el contenido en la pantalla */
-    padding: 20px;
+@import url(https://fonts.googleapis.com/css?family=Open+Sans:400,700);@font-face {
+    font-family: DauphinPlain;
+    src: url(/fonts/DauphinPlain.eot?#iefix) format('embedded-opentype'),url(/fonts/DauphinPlain.woff) format('woff'),url(/fonts/DauphinPlain.ttf) format('truetype'),url(/fonts/DauphinPlain.svg#DauphinPlain) format('svg');
+    font-weight: 400;
+    font-style: normal
 }
 
-/* 2. Estilo del encabezado */
-encabezado-central {
+
+
+
+
+.lenguajes{
+    margin-top: 100px;
     text-align: center;
+   
 }
 
-h1 {
-  font-size: 80px; /* Tamaño grande para el título principal */
-    margin-bottom: 10px;
+.lenguajes a{
+    font-size: 13px;
+    color: rgb(0, 0, 0);
+    transition: all 300ms   ;
+   
 }
 
-subtitulo {
-   font-size: 80px; /* Tamaño grande para el título principal */
-    margin-bottom: 10px;
+.lenguajes a:hover{
+    color: rgb(255, 135, 37);
 }
 
-/* 3. La magia de las columnas */
-seccion-columnas {
-    display: flex;       /* Pone las cajas una al lado de la otra */
-    gap: 40px;          /* Espacio entre las columnas */
-    margin-top: 20px;
+.parrafo a{
+        font-size: 13px;
+    color: rgb(0, 0, 0);
+    transition: all 300ms   ;
+}
+ .parrafo a:hover{
+    color: rgb(255, 135, 37);
+ }
+
+ .parrafos .parrafo-divisor{
+    background-color: aqua;
+ } 
+h1{text-align: center;
+    font-size: 70px;
 }
 
-columna {
-    flex: 1;            /* Ambas columnas ocupan el mismo ancho */
-    text-align: justify; /* Alineación perfecta a los lados */
+h1,h2,h3{
+    font-style: italic;
+    font-weight: 400;
+     font-family:  DauphinPlain;
 }
 
-h3 {
-    font-style: italic;  /* Títulos inclinados como en la imagen */
-    font-weight: normal;
-    font-size: 28px;
+h3,h4,h5{
+    font-weight: 400;
+}
+
+
+
+
+body{
+    font-family:'Open Sans', Arial, sans-serif;
+    display: flex;
+    flex-direction: column;
+    width: 980px;
+    margin: 0 auto;
+    
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    
+}
+
+.parrafos{
+    
+    display: flex;
+    padding: 10px;
+    margin: 10px;
+   
+    text-align: justify;
+   
+
+  
+}   
+
+
+
+
+
+
+.contenedor{
+    text-align: justify;
+    width: 100%;
+}
+.parrafo{
+    padding: 15px;
+    
+    border-bottom: 1px solid #414141;
+    padding-bottom: 30px;
+    padding-top: 30px;
+  
+   
+   
+}
+
+
+
+p{
+    font-size: 15px;
+     
+      margin: 0 0 15px 0;
+
+}
+
+
+
+.contenedor-options{
+    display: flex;
+    flex-direction: row;
+
+    font-size: 10px;
+    
+
+    
+}
+
+.contenedor-options .subcontenedor{
+    padding: 5px;
+    display: flex;
+    flex-direction: column;
+}
+
+.contenedor-options .subcontenedor button{
+    padding: 5px;
+    margin-top: 5px;
+}
+
+.contenedor-options 
+.parrafo .contenedor{
+    text-align: justify;
+}
+
+.parrafo .sub-parrafo{
+    text-align: justify;
+}
+
+
+footer{
+padding-bottom: 100px;
+}
+
+footer p{
+    text-decoration: none;
+    transition: all 300ms;
+    cursor: pointer;
+}
+
+footer p:hover{
+    color: coral;
+}
+
+footer a{
+    text-decoration: none;
+    transition: all 300ms;
+    color: #414141;
+}
+
+footer a:hover{
+    color: coral;
+}
+
+
+
+@media screen and (max-width:980px) {
+
+    body{
+        width: 100%;
+    }
+    
 }

@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Practica 3: Galeria / portafolio</title>
+    <style>
+        * {box-sizing: border-box;}
+        body {
+            margin: 0;
+            font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+            background: rgb(156, 0, 0);
+            color: antiquewhite;
+        }
+        header{
+            text-align: center;
+            padding: 2rem 1rem 1rem;
+        }
+        header h1{
+            margin: 0 0 0.25rem;
+        }
+        header p{
+            margin: 0;
+            color: rgb(189, 85, 85);
+        }
+
+        .gallery{
+            max-width: 1100px;
+            margin: 1.5rem auto 2.5rem;
+            padding: 0.1rem;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 1.25rem;
+        }
+        figure{
+            margin: 0;
+            background: red;
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 4px 12px rgba(0, 0, 0,0.08);
+            transition: transform 0.15s ease,
+            box_shadow 0.15s ease;
+            cursor: pointer;
+        }
+        figure:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 10px 20px rgba(0,0,0,0.12);
+    }
+
+    figure img {
+      width: 100%;
+      height: 180px;
+      object-fit: cover;
+      display: block;
+    }
+
+    figcaption {
+      padding: 0.75rem 0.9rem 1rem;
+    }
+
+    figcaption h2 {
+      font-size: 1rem;
+      margin: 0 0 0.25rem;
+    }
+
+    figcaption p {
+      margin: 0;
+      font-size: 0.85rem;
+      color: #c4cddb;
+    }
+
+    .tag{
+        display: inline-block;
+        margin-top: 0.5rem;
+        padding: 0.1rem 0.5rem;
+        border-radius: 999px;
+        font-size: 0.75rem;
+        background: rgb(122, 46, 46);
+        color: rgb(192, 50, 50);
+    }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Mi portafolio</h1>
+        <p>galeria de proyectos realizada con HTML5 y CSS grid</p>
+    </header>
+    <main class="gallery">
+        <figure>
+            <img src="https://indiejuegos.com/wp-content/uploads/2025/04/10-mejores-juegos-de-la-historia-1024x819.png" alt="proyecto 1">
+            <figcaption>
+                <h2>proyecto 1</h2>
+                <p>sitio web estatico para una cafeteria local</p>
+                <span class="tag">HTML . CSS</span>
+            </figcaption>
+        </figure>
+
+     <figure>
+            <img src="https://cdn.ligadegamers.com/imagenes/shovel-knight-mejores-juegos-indie.jpg" alt="proyecto 1">
+            <figcaption>
+                <h2>proyecto 2</h2>
+                <p>landing page de un curso en linea</p>
+                <span class="tag">HTML . CSS</span>
+            </figcaption>
+        </figure>
+        <figure>
+      <img src="https://via.placeholder.com/400x250?text=Proyecto+3" alt="Proyecto 3">
+      <figcaption>
+        <h2>Proyecto 3</h2>
+        <p>Portfolio personal para un diseñador gráfico.</p>
+        <span class="tag">UI · UX</span>
+      </figcaption>
+    </figure>
+
+    <figure>
+      <img src="https://via.placeholder.com/400x250?text=Proyecto+4" alt="Proyecto 4">
+      <figcaption>
+        <h2>Proyecto 4</h2>
+        <p>Blog sencillo sobre tecnología y programación.</p>
+        <span class="tag">Blog</span>
+      </figcaption>
+    </figure>
+    </main>
+</body>
+</html>
